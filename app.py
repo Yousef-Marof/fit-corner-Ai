@@ -125,7 +125,7 @@ with tab3:
         ---
         ### How to Activate:
         1. Transfer your chosen plan amount via **Vodafone Cash / Mobile Wallet / InstaPay (to Wallet)** on: `01146479860`
-        2. [Click here to send payment screenshot on WhatsApp](https://wa.me!)
+        2. [Click here to send payment screenshot on WhatsApp](https://https://wa.me/YousefMarof6.6?s=t!)
         3. Receive your instant **VIP Access Code** and enter it in the left sidebar!
         """)
     else:
