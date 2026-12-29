@@ -125,9 +125,10 @@ with tab3:
         ---
         ### How to Activate:
         1. Transfer your chosen plan amount via **Vodafone Cash / Mobile Wallet / InstaPay (to Wallet)** on: `01146479860`
-        2. [Click here to send payment screenshot on WhatsApp](https://https://wa.me201146479860)
-        3. Receive your instant **VIP Access Code** and enter it in the left sidebar!
+        2. Click the green button below to send the payment screenshot on WhatsApp:
         """)
+        st.link_button("📲 Send Screenshot on WhatsApp", "https://wa.me201146479860")
+        st.markdown("3. Receive your instant **VIP Access Code** and enter it in the left sidebar!")
     else:
         col_ai1, col_ai2 = st.columns(2)
         with col_ai1:
