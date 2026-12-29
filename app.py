@@ -118,8 +118,8 @@ with tab3:
         st.warning("🔒 **This AI Coach feature is locked for VIP members only!**")
         st.markdown("""
         ### How to unlock AI Workout & Diet Plans?
-        1. Transfer subscription fee via **InstaPay / Vodafone Cash**: `010XXXXXXXX`
-        2. Send screenshot on **WhatsApp**: `+2010XXXXXXXX`
+        1. Transfer subscription fee via **Vodafone Cash / Mobile Wallet / InstaPay (to Wallet)** on: `01146479860`
+        2. [Click here to send payment screenshot on WhatsApp](https://201146479860)
         3. Receive your instant **VIP Access Code** and enter it in the left sidebar!
         """)
     else:
