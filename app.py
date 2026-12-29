@@ -124,7 +124,7 @@ with tab3:
 
         ---
         ### How to Activate:
-        1. Transfer your chosen plan amount via **Vodafone Cash / Mobile Wallet / InstaPay (to Wallet)** on: `01012345678`
+        1. Transfer your chosen plan amount via **Vodafone Cash / Mobile Wallet / InstaPay (to Wallet)** on: `01146479860`
         2. [Click here to send payment screenshot on WhatsApp](https://wa.me!)
         3. Receive your instant **VIP Access Code** and enter it in the left sidebar!
         """)
@@ -153,7 +153,6 @@ with tab3:
                     st.markdown(response.text)
                 except Exception:
                     st.error("⚠️ Connection error. Please check your internet and try again.")
-
 
 with tab4:
     st.subheader("🏋️ Smart Plate Loader Calculator")
